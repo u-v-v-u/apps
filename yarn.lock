@@ -300,14 +300,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@iconify/svelte@npm:^3.0.1":
-  version: 3.0.1
-  resolution: "@iconify/svelte@npm:3.0.1"
+"@iconify/svelte@npm:^5.0.0":
+  version: 5.2.5
+  resolution: "@iconify/svelte@npm:5.2.5"
   dependencies:
     "@iconify/types": ^2.0.0
   peerDependencies:
-    svelte: ">=3"
-  checksum: 5739aa18e10593b6fdb2bcfe4ea0b719b85c8b12b705674d6f73354347e62961220427017eec5f5a86361790a3cdaf9cda1ab57f08dee76b4bff244c35d00d0e
+    svelte: ">5.0.0"
+  checksum: b13b604728f8a4f1d2c641ff59d1b699df349de583fdb264984895ae6703a0fdcecc1f9dd9ffc30773a15f3fedb0d091d5dbaefba096982b6d9b08639195b8db
   languageName: node
   linkType: hard
 
@@ -1228,7 +1228,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "chat@workspace:apps/chat"
   dependencies:
-    "@iconify/svelte": ^3.0.1
+    "@iconify/svelte": ^5.0.0
     "@supabase/auth-helpers-sveltekit": ^0.8.6
     "@supabase/supabase-js": ^2.2.1
     "@sveltejs/adapter-auto": ^1.0.0
